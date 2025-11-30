@@ -1,6 +1,7 @@
 # 🎄 Advent of Go Template 🎄
 
-This repository serves as a template for solving Advent of Code puzzles in Go.
+This repository is based on the template repo [Spissable/advent-of-go-template: A simplistic template to start solving advent of code puzzles using Go.](https://github.com/Spissable/advent-of-go-template)
+
 
 ## How to use
 
